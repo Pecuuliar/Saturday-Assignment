@@ -1,0 +1,132 @@
+body{
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+@font-face {
+    src: url(Gontserrat-Bold.ttf);
+    font-family: Gontserrat;
+}
+
+@font-face {
+    font-family: Voyage-Bold;
+    src: url(Voyage-Bold.otf);
+}
+
+a{
+    font-family: Gontserrat;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px;
+}
+
+a:hover{
+    background-color: #ffebe6;
+}
+
+h4{
+    font-family: Gontserrat;
+    color: #913822;
+    font-size: 32px;
+    
+}
+
+.Header{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    align-items: center;
+    margin-top: 18px;
+    
+    
+}
+
+.Header a{
+    text-decoration: none;
+    color: #141414;
+    
+}
+
+h2{
+    font-family: Voyage-Bold;
+    font-size: 110px;
+    text-align: center;
+    color: #913822;
+    margin: 65px;
+    line-height: 0em;
+}
+
+h3{
+    font-family: voyage-bold;
+    font-size: 80px;
+    Text-align: left;
+    margin-left: 10%;
+    color: #913822;
+    margin-bottom: 1px;
+}
+
+
+h2 span{
+    font-style: italic;
+    color: #da5a3b;
+    
+
+}
+
+p{
+    font-size: 25px;
+    font-family: gontserrat;    
+    
+}
+
+.para{
+    line-height: 0.4;
+    text-align: center;
+    font-family: gontserrat;
+    font-size: 27px;  
+
+}
+
+.allimg{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+}
+
+.allimg img{
+
+    border-radius: 20px;
+    margin: 20px;
+}
+    border-radius: 50px;
+}
+
+footer{
+    font-family: gontserrat;
+    text-align: center;
+    font-size: 22x;
+}
+
+.shop1{
+    border: solid 2px; width: 110px; height: 20px;
+    border-radius: 9px;
+    align-items: center;
+    border-color: #ffd3c8;
+}
+
+.Categories{
+    margin-left: 10%;
+    font-size: 15px;
+    margin-top: 0;
+    line-height: 0.05;
+}
+
+.About p{
+    margin-left: 10%;
+    margin-right: 10%;
+    font-size: 15px;
+    font-size: 22px;
+    text-align: justify;
+}
